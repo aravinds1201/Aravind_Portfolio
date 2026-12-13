@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aravind Sankar — IT Undergraduate &amp; Software Developer</title>
+  <meta name="description" content="Portfolio of Aravind Sankar, B.Tech IT student at Thiagarajar College of Engineering, Madurai. Focused on Web Technology, Database Management, and Cloud Computing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Aravind Sankar home">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-text">Aravind<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#focus">Interests</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-nav-cta" id="printBtn" type="button" title="Print or save portfolio as PDF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" x2="12" y1="15" y2="3"></line>
+          </svg>
+          <span>Save PDF</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Software Roles &middot; Madurai</span>
+          </div>
+
+          <h1>
+            Hi, I'm <span class="gradient-text">Aravind Sankar</span>
+          </h1>
+
+          <div class="role-line" aria-live="polite">
+            <span class="role-prefix">&gt;_</span>
+            <span id="typedRole">B.Tech IT Undergraduate</span>
+            <span class="cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-subtitle">
+            Information Technology undergraduate at <strong>Thiagarajar College of Engineering</strong> (2023–2027), building practical solutions across <strong>Web Technology</strong>, <strong>Database Management</strong>, and <strong>Cloud Computing</strong> — backed by hands-on internships in AI study tools and ML-based phishing detection.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          </div>
+
+          <ul class="social-row" aria-label="Contact and social profiles">
+            <li>
+              <a href="https://github.com/aravinds1201/" target="_blank" rel="noopener noreferrer" class="social-chip">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                <span>GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/aravind-s-7711a1329/" target="_blank" rel="noopener noreferrer" class="social-chip">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:aravinds2006vlr@gmail.com" class="social-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>aravinds2006vlr@gmail.com</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-card-wrap reveal" aria-label="Profile card">
+          <div class="hero-card spotlight-card">
+            <div class="portrait-ring">
+              <div class="portrait-frame">
+                <img src="assets/profile.jpg" alt="Portrait of Aravind Sankar in formal attire" width="420" height="500" />
+              </div>
+              <div class="portrait-caption">
+                <span class="caption-badge">B.Tech IT &middot; TCE Madurai</span>
+              </div>
+            </div>
+
+            <div class="profile-stats">
+              <div class="stat-box">
+                <span class="stat-num">7.18</span>
+                <span class="stat-label">CGPA / 10</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num">2</span>
+                <span class="stat-label">Internships</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num">4</span>
+                <span class="stat-label">Certifications</span>
+              </div>
+            </div>
+
+            <div class="profile-meta">
+              <div class="meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Madurai, India</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Leadership</span>
+                <span class="meta-value">College Handball Captain</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Areas of Interest -->
+    <section class="section" id="focus">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">01 / Areas of Interest</p>
+          <h2>Core Focus Domains</h2>
+          <p class="section-sub">Foundational areas where I build projects, deepen coursework, and pursue certifications.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card spotlight-card focus-card reveal">
+            <div class="card-icon icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="14" x="3" y="4" rx="2"/><path d="M8 20h8M12 18v2"/><path d="m9 10 2 2-2 2"/><path d="M13 14h2"/></svg>
+            </div>
+            <h3>Web Technology</h3>
+            <p>Designing responsive, accessible web platforms like <strong>Mentor Connect</strong> using structured HTML, modern CSS, and JavaScript.</p>
+          </article>
+          <article class="card spotlight-card focus-card reveal">
+            <div class="card-icon icon-teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+            </div>
+            <h3>Database Management</h3>
+            <p>Modeling relational schemas in <strong>MySQL</strong> and document-oriented storage in <strong>MongoDB</strong> for reliable data-driven apps.</p>
+          </article>
+          <article class="card spotlight-card focus-card reveal">
+            <div class="card-icon icon-violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            </div>
+            <h3>Cloud Computing</h3>
+            <p>Certified in Cloud Computing &amp; Industrial IoT via <strong>NPTEL</strong>, exploring scalable cloud architectures and connected systems.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">02 / Experience</p>
+          <h2>Professional Experience</h2>
+          <p class="section-sub">Applied industry and lab experience in machine learning security and AI-assisted education tools.</p>
+        </div>
+
+        <div class="timeline-rail">
+          <article class="timeline-entry reveal">
+            <div class="timeline-node" aria-hidden="true">
+              <span class="node-core"></span>
+            </div>
+            <div class="card spotlight-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="role-chip">Software Developer</span>
+                  <h3>RGreen Technologies</h3>
+                  <p class="org-name">Madurai &middot; Machine Learning &amp; Security</p>
+                </div>
+                <span class="date-badge">05 Dec 2025 – 02 Jan 2026</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Developed a phishing URL detection system using machine learning.</li>
+                <li>Extracted lexical and domain-based features from URLs for structured classification.</li>
+                <li>Trained classification models to accurately detect malicious URLs.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag tag-accent">Machine Learning</span>
+                <span class="tag">Lexical Feature Extraction</span>
+                <span class="tag">Classification Models</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-entry reveal">
+            <div class="timeline-node" aria-hidden="true">
+              <span class="node-core"></span>
+            </div>
+            <div class="card spotlight-card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="role-chip role-chip-teal">In-lab Intern</span>
+                  <h3>Team Project</h3>
+                  <p class="org-name">Madurai &middot; AI &amp; EdTech</p>
+                </div>
+                <span class="date-badge">02 Jun 2025 – 13 Jun 2025</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Built an AI-powered study planner to help students manage learning effectively.</li>
+                <li>Generated course outcome-wise important topics automatically.</li>
+                <li>Summarized study materials (PPT, PDF, Notes) using AI pipelines.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag tag-teal">AI Study Planner</span>
+                <span class="tag">PDF / PPT Summarization</span>
+                <span class="tag">Outcome Mapping</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 / Selected Work</p>
+          <h2>Featured Projects</h2>
+          <p class="section-sub">Independent and domain-focused applications built to solve real-world problems.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card spotlight-card project-card reveal">
+            <div class="project-visual visual-mediguard" aria-hidden="true">
+              <svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="20" width="128" height="100" rx="12" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.24"/>
+                <circle cx="52" cy="52" r="14" fill="#2dd4bf" fill-opacity="0.22" stroke="#2dd4bf" stroke-width="1.5"/>
+                <path d="M46 52h12M52 46v12" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round"/>
+                <rect x="38" y="78" width="90" height="8" rx="4" fill="currentColor" fill-opacity="0.28"/>
+                <rect x="38" y="94" width="64" height="7" rx="3.5" fill="currentColor" fill-opacity="0.16"/>
+
+                <path d="M156 70h48" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="4 4"/>
+                <circle cx="180" cy="70" r="14" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-width="1.5"/>
+                <path d="m175 70 3.5 3.5 6.5-7" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                <rect x="212" y="20" width="128" height="100" rx="12" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.24"/>
+                <rect x="228" y="38" width="52" height="18" rx="9" fill="#2dd4bf" fill-opacity="0.2"/>
+                <rect x="236" y="45" width="36" height="4" rx="2" fill="#2dd4bf"/>
+                <rect x="228" y="68" width="96" height="8" rx="4" fill="currentColor" fill-opacity="0.28"/>
+                <rect x="228" y="84" width="76" height="7" rx="3.5" fill="currentColor" fill-opacity="0.16"/>
+                <rect x="228" y="98" width="52" height="7" rx="3.5" fill="currentColor" fill-opacity="0.14"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge badge-active">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  2026 – Present
+                </span>
+                <span class="project-type">Healthcare Tech</span>
+              </div>
+              <h3>MediGuard — Finding Drug-Drug Interactions</h3>
+              <p>
+                Helps users identify possible interactions between multiple medications and understand potential risks associated with combining different drugs.
+              </p>
+              <div class="tag-row">
+                <span class="tag tag-teal">Drug Interaction Analysis</span>
+                <span class="tag">Medication Safety</span>
+                <span class="tag">Risk Assessment</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card spotlight-card project-card reveal">
+            <div class="project-visual visual-mentor" aria-hidden="true">
+              <svg viewBox="0 0 360 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="24" y="24" width="112" height="92" rx="12" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.24"/>
+                <circle cx="80" cy="54" r="16" fill="#60a5fa" fill-opacity="0.22" stroke="#60a5fa" stroke-width="1.5"/>
+                <path d="M62 94c3-11 12-16 18-16s15 5 18 16" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round"/>
+
+                <path d="M144 56c18-16 54-16 72 0" stroke="#60a5fa" stroke-width="2" stroke-linecap="round"/>
+                <path d="M216 84c-18 16-54 16-72 0" stroke="#60a5fa" stroke-width="2" stroke-opacity="0.6" stroke-dasharray="4 4" stroke-linecap="round"/>
+
+                <rect x="224" y="24" width="112" height="92" rx="12" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.24"/>
+                <rect x="242" y="42" width="76" height="10" rx="5" fill="#60a5fa" fill-opacity="0.3"/>
+                <rect x="242" y="62" width="60" height="7" rx="3.5" fill="currentColor" fill-opacity="0.22"/>
+                <rect x="242" y="76" width="72" height="7" rx="3.5" fill="currentColor" fill-opacity="0.16"/>
+                <rect x="242" y="92" width="46" height="12" rx="6" fill="#60a5fa" fill-opacity="0.24"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-badge">2024</span>
+                <span class="project-type">Independent Project</span>
+              </div>
+              <h3>Mentor Connect — Web Development</h3>
+              <p>
+                A web platform connecting students with experienced mentors for personalized guidance, career advice, and structured skill development.
+              </p>
+              <div class="tag-row">
+                <span class="tag tag-accent">Web Development</span>
+                <span class="tag">Student Mentorship</span>
+                <span class="tag">Career Guidance</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Certifications -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">04 / Capabilities</p>
+          <h2>Technical Skills &amp; Certifications</h2>
+          <p class="section-sub">Core programming, database, and web/mobile tools paired with verified certifications.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Skill category filter">
+          <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" type="button" data-filter="stack" role="tab" aria-selected="false">Technical Stack</button>
+          <button class="filter-btn" type="button" data-filter="certs" role="tab" aria-selected="false">Certifications</button>
+        </div>
+
+        <div class="grid-2 skills-grid">
+          <article class="card spotlight-card reveal" data-category="stack">
+            <div class="card-head-inline">
+              <div class="card-icon icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3 class="card-title">Technical Stack</h3>
+            </div>
+
+            <div class="skill-groups">
+              <div class="skill-group">
+                <span class="skill-label">Programming Languages</span>
+                <div class="skill-pill-row">
+                  <span class="skill-pill pill-primary">Java</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <span class="skill-label">Databases</span>
+                <div class="skill-pill-row">
+                  <span class="skill-pill pill-primary">MySQL</span>
+                  <span class="skill-pill pill-primary">MongoDB</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <span class="skill-label">App &amp; Web Development</span>
+                <div class="skill-pill-row">
+                  <span class="skill-pill pill-primary">Android Studio</span>
+                  <span class="skill-pill">HTML</span>
+                  <span class="skill-pill">CSS</span>
+                  <span class="skill-pill">JavaScript</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card spotlight-card reveal" data-category="certs">
+            <div class="card-head-inline">
+              <div class="card-icon icon-teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </div>
+              <h3 class="card-title">Certifications</h3>
+            </div>
+
+            <ul class="cert-list">
+              <li>
+                <div class="cert-info">
+                  <span class="cert-name">Cloud Computing</span>
+                </div>
+                <span class="cert-issuer">NPTEL</span>
+              </li>
+              <li>
+                <div class="cert-info">
+                  <span class="cert-name">Introduction to Industry 4.0 and Industrial IoT</span>
+                </div>
+                <span class="cert-issuer">NPTEL</span>
+              </li>
+              <li>
+                <div class="cert-info">
+                  <span class="cert-name">MySQL Certification</span>
+                </div>
+                <span class="cert-issuer issuer-alt">Infosys Springboard</span>
+              </li>
+              <li>
+                <div class="cert-info">
+                  <span class="cert-name">Web Technologies (HTML, CSS, JavaScript)</span>
+                </div>
+                <span class="cert-issuer issuer-alt">Infosys Springboard</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">05 / Academic Background</p>
+          <h2>Education</h2>
+        </div>
+
+        <div class="edu-list">
+          <article class="card spotlight-card edu-item reveal">
+            <div class="edu-main">
+              <span class="edu-year">2023 – 2027</span>
+              <h3>Thiagarajar College of Engineering</h3>
+              <p class="edu-degree">B.Tech in Information Technology &middot; Madurai</p>
+            </div>
+            <div class="edu-score-block">
+              <span class="score-pill">CGPA: 7.18 / 10</span>
+              <div class="score-bar" aria-hidden="true">
+                <span style="width: 71.8%"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card spotlight-card edu-item reveal">
+            <div class="edu-main">
+              <span class="edu-year">2023</span>
+              <h3>Om Sakthi Narayani Matric Hr Sec School Sripuram</h3>
+              <p class="edu-degree">Higher Secondary (12th) &middot; Vellore</p>
+            </div>
+            <div class="edu-score-block">
+              <span class="score-pill">88%</span>
+              <div class="score-bar" aria-hidden="true">
+                <span style="width: 88%"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card spotlight-card edu-item reveal">
+            <div class="edu-main">
+              <span class="edu-year">2021</span>
+              <h3>Om Sakthi Narayani Matric Hr Sec School Sripuram</h3>
+              <p class="edu-degree">Secondary School (10th) &middot; Vellore</p>
+            </div>
+            <div class="edu-score-block">
+              <span class="score-pill">88%</span>
+              <div class="score-bar" aria-hidden="true">
+                <span style="width: 88%"></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership & Activities -->
+    <section class="section section-alt" id="leadership">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">06 / Beyond Code</p>
+          <h2>Leadership &amp; Athletics</h2>
+        </div>
+
+        <div class="card spotlight-card leadership-card reveal">
+          <div class="leadership-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+          </div>
+          <div class="leadership-content">
+            <div class="leadership-badge">Team Captain (2026 – 2027)</div>
+            <h3>College Handball Team (2023 – 2027)</h3>
+            <ul class="bullet-list">
+              <li>Handball Player on the College Team (2023 – 2027) and appointed <strong>Team Captain (2026 – 2027)</strong>.</li>
+              <li>Represented the college in Inter-university tournaments under Anna University &amp; Madurai.</li>
+              <li>Represented school at the state-level handball tournament.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box card spotlight-card reveal">
+          <div>
+            <p class="eyebrow">07 / Connect</p>
+            <h2>Let's Build Something Together</h2>
+            <p class="contact-lead">
+              Available for software development internships, web &amp; database projects, and collaborative engineering opportunities.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="contact-row">
+              <a class="contact-link" href="mailto:aravinds2006vlr@gmail.com">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">aravinds2006vlr@gmail.com</span>
+              </a>
+              <button class="copy-btn" type="button" data-copy="aravinds2006vlr@gmail.com">Copy</button>
+            </div>
+            <div class="contact-row">
+              <a class="contact-link" href="tel:+919942223742">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 9942223742</span>
+              </a>
+              <button class="copy-btn" type="button" data-copy="+91 9942223742">Copy</button>
+            </div>
+            <div class="contact-socials">
+              <a class="btn btn-primary" href="https://www.linkedin.com/in/aravind-s-7711a1329/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+              <a class="btn btn-secondary" href="https://github.com/aravinds1201/" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Aravind Sankar &middot; Madurai, India</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
